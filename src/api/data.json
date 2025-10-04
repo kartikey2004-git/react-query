@@ -1,0 +1,209 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Introduction to JavaScript",
+      "tags": [
+        "javascript",
+        "programming",
+        "basics"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Getting Started with React",
+      "tags": [
+        "react",
+        "javascript",
+        "frontend"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Node.js for Beginners",
+      "tags": [
+        "nodejs",
+        "backend",
+        "javascript"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Mastering MongoDB",
+      "tags": [
+        "mongodb",
+        "database",
+        "backend"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "CSS Grid vs Flexbox",
+      "tags": [
+        "css",
+        "frontend",
+        "design"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Understanding REST APIs",
+      "tags": [
+        "api",
+        "backend",
+        "rest"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Deploying Apps with Vercel",
+      "tags": [
+        "deployment",
+        "vercel",
+        "frontend"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Express.js Routing",
+      "tags": [
+        "express",
+        "nodejs",
+        "backend"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "React Hooks Deep Dive",
+      "tags": [
+        "react",
+        "javascript",
+        "hooks"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Introduction to TypeScript",
+      "tags": [
+        "typescript",
+        "javascript",
+        "programming"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Async/Await in JS",
+      "tags": [
+        "javascript",
+        "async",
+        "promises"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Authentication with JWT",
+      "tags": [
+        "auth",
+        "jwt",
+        "backend"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Building a ToDo App",
+      "tags": [
+        "react",
+        "frontend",
+        "project"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "GraphQL Basics",
+      "tags": [
+        "graphql",
+        "api",
+        "backend"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Debugging JavaScript",
+      "tags": [
+        "javascript",
+        "debugging",
+        "tools"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "nigga saale teri toh fielding lagaunga",
+      "tags": [
+        "programming",
+        "basics",
+        "react"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "hello nigga",
+      "tags": [
+        "javascript",
+        "mongodb",
+        "express"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "yoo nigga",
+      "tags": [
+        "programming",
+        "database"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "wassup niks",
+      "tags": [
+        "javascript",
+        "database"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "khaana khalo",
+      "tags": [
+        "programming",
+        "database"
+      ]
+    }
+  ],
+  "tags": [
+    "javascript",
+    "programming",
+    "basics",
+    "react",
+    "frontend",
+    "nodejs",
+    "backend",
+    "mongodb",
+    "database",
+    "css",
+    "design",
+    "api",
+    "rest",
+    "deployment",
+    "vercel",
+    "express",
+    "hooks",
+    "typescript",
+    "async",
+    "promises",
+    "auth",
+    "jwt",
+    "project",
+    "graphql",
+    "debugging",
+    "tools"
+  ]
+}
